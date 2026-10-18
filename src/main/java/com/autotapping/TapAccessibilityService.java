@@ -99,6 +99,7 @@ public class TapAccessibilityService extends AccessibilityService {
                 .addStroke(stroke)
                 .build();
 
+        FloatingOverlayService.markAutoTap();
         dispatchGesture(gesture, null, null);
     }
 }
